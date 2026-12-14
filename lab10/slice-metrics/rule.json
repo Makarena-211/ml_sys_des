@@ -1,0 +1,6 @@
+{
+  "min_overall_gain": 0.005,
+  "max_slice_drop": 0.01,
+  "max_ece": 0.1,
+  "mandatory_slices": ["account_group=new & payment_method=cash_on_delivery"]
+}

@@ -1,0 +1,6 @@
+﻿profile,precision,concurrency,max_by_memory,p95_TTFT_s,p95_TPOT_ms,output_tokens_s,errors_pct,eligible,rejected_by
+A,bf16,8,15,0.45,28,220,0.1,False,throughput
+B,bf16,12,15,0.7,34,310,0.2,True,—
+C,bf16,14,15,1.1,52,380,0.2,False,TTFT;TPOT
+D,int8,24,27,0.76,38,430,0.3,True,—
+E,int8,28,27,0.79,39,450,0.8,False,memory;errors

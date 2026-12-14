@@ -1,0 +1,80 @@
+{
+  "reference": "first 70% temporal period",
+  "reference_mature_brier": 0.004729515642057056,
+  "thresholds": {
+    "score_psi_alert": 0.2,
+    "feature_psi_alert": 0.2,
+    "missing_device_rate_alert": 0.01,
+    "brier_delta_alert": 0.002
+  },
+  "max_score_psi": 0.01576458570038717,
+  "max_device_psi": 0.0031122445778988188,
+  "alerts": [
+    {
+      "day": "2026-03-19",
+      "signal": "mature_cohort_brier",
+      "value": 0.007149641006915873
+    },
+    {
+      "day": "2026-03-20",
+      "signal": "mature_cohort_brier",
+      "value": 0.008533758636516583
+    },
+    {
+      "day": "2026-03-22",
+      "signal": "mature_cohort_brier",
+      "value": 0.009286575855185792
+    },
+    {
+      "day": "2026-03-23",
+      "signal": "mature_cohort_brier",
+      "value": 0.007056495938421904
+    },
+    {
+      "day": "2026-03-24",
+      "signal": "mature_cohort_brier",
+      "value": 0.008744526785534614
+    },
+    {
+      "day": "2026-03-25",
+      "signal": "mature_cohort_brier",
+      "value": 0.008531937049731183
+    },
+    {
+      "day": "2026-03-26",
+      "signal": "mature_cohort_brier",
+      "value": 0.009494463997533243
+    },
+    {
+      "day": "2026-03-27",
+      "signal": "mature_cohort_brier",
+      "value": 0.007567008007317737
+    },
+    {
+      "day": "2026-03-28",
+      "signal": "mature_cohort_brier",
+      "value": 0.008774357230184526
+    },
+    {
+      "day": "2026-03-29",
+      "signal": "mature_cohort_brier",
+      "value": 0.007305496384027667
+    },
+    {
+      "day": "2026-03-30",
+      "signal": "mature_cohort_brier",
+      "value": 0.010673515038749725
+    },
+    {
+      "day": "2026-03-31",
+      "signal": "mature_cohort_brier",
+      "value": 0.009209811085574839
+    },
+    {
+      "day": "2026-04-01",
+      "signal": "mature_cohort_brier",
+      "value": 0.008214449054296498
+    }
+  ],
+  "note": "drift/quality alerts trigger investigation; they do not auto-promote a model"
+}

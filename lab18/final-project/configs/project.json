@@ -1,0 +1,22 @@
+{
+  "seed": 2026,
+  "n_orders": 600000,
+  "monthly_volume": 200000,
+  "fraud_rate_target": 0.005,
+  "fraud_cost_rub": 8000,
+  "false_review_cost_rub": 150,
+  "review_quota_monthly": 3000,
+  "slo_p95_ms": 100,
+  "label_delay_days": 7,
+  "feature_names": [
+    "amount",
+    "account_age_days",
+    "payment_risk",
+    "orders_last_hour",
+    "device_risk",
+    "weekend"
+  ],
+  "months_of_history": 3,
+  "orders_per_month": 200000,
+  "shift_start_fraction": 0.85
+}

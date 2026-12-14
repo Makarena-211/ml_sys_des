@@ -1,0 +1,10 @@
+data:
+  path: ../data/reviews.csv
+  target: label
+  test_size: 0.25
+model:
+  name: logistic_regression
+  C: 1.0
+  max_iter: 300
+seed: 2026
+output_dir: ../runs

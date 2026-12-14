@@ -1,0 +1,20 @@
+{
+  "processed": 5,
+  "accepted": 0,
+  "quarantined": 5,
+  "rejected_share": 1.0,
+  "error_counts": {
+    "schema": 0,
+    "range": 1,
+    "uniqueness": 0,
+    "freshness": 4
+  },
+  "error_shares": {
+    "schema": 0.0,
+    "range": 0.2,
+    "uniqueness": 0.0,
+    "freshness": 0.8
+  },
+  "now": "2026-11-12T11:38:29.896221Z",
+  "max_age_seconds": 86400
+}

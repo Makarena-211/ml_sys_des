@@ -1,0 +1,12 @@
+slice,kind,n,n_positive,selected,pr_auc,recall_at_capacity
+account_group=old,marginal,4144,94,62,0.5249472361478635,0.3829787234042553
+account_group=new,marginal,1856,40,27,0.2577330073953669,0.25
+payment_method=card,marginal,2687,60,40,0.4806574873522886,0.35
+payment_method=cash_on_delivery,marginal,2115,54,31,0.45310740473756167,0.3148148148148148
+payment_method=wallet,marginal,1198,20,17,0.508765952838873,0.4
+account_group=old & payment_method=card,intersection,1861,42,27,0.5125067328663149,0.3333333333333333
+account_group=old & payment_method=cash_on_delivery,intersection,1463,38,21,0.6110631661454076,0.34210526315789475
+account_group=old & payment_method=wallet,intersection,820,14,12,0.5815640775949449,0.5
+account_group=new & payment_method=card,intersection,826,18,12,0.45132515576737225,0.3333333333333333
+account_group=new & payment_method=cash_on_delivery,intersection,652,16,9,0.03315548788210239,0.0
+account_group=new & payment_method=wallet,intersection,378,6,5,0.38502608502608504,0.16666666666666666

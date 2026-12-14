@@ -1,0 +1,5 @@
+{"event_id":"evt-001","timestamp":"2026-01-01T11:55:00Z","user_id":17,"item_id":42,"event_type":"click"}
+{"event_id":"evt-002","timestamp":"2026-01-01T11:50:00Z","user_id":18,"item_id":43,"event_type":"view","source_version":"v2"}
+{"event_id":"evt-001","timestamp":"2026-01-01T11:55:00Z","user_id":17,"item_id":42,"event_type":"click"}
+{"event_id":"evt-004","timestamp":"2026-01-01T11:40:00Z","user_id":0,"item_id":11,"event_type":"purchase"}
+{"event_id":"evt-005","timestamp":"2025-12-30T11:00:00Z","user_id":19,"item_id":44,"event_type":"view"}

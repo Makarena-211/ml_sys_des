@@ -1,0 +1,54 @@
+[
+  {
+    "time_s": 60,
+    "from": "v1_only",
+    "to": "canary_5pct",
+    "reason": "candidate observation starts",
+    "n": 4000,
+    "limits_checked": {
+      "p95_ms": 100.0,
+      "error_rate": 0.01,
+      "degraded_rate": 0.05,
+      "min_requests_per_version": 200
+    }
+  },
+  {
+    "time_s": 120,
+    "from": "canary_5pct",
+    "to": "canary_fallback",
+    "reason": "shared source unavailable; fallback used by both versions",
+    "n": 4000,
+    "limits_checked": {
+      "p95_ms": 100.0,
+      "error_rate": 0.01,
+      "degraded_rate": 0.05,
+      "min_requests_per_version": 200
+    }
+  },
+  {
+    "time_s": 180,
+    "from": "canary_fallback",
+    "to": "canary_5pct",
+    "reason": "source restored; hold candidate share for a fresh window",
+    "n": 4000,
+    "limits_checked": {
+      "p95_ms": 100.0,
+      "error_rate": 0.01,
+      "degraded_rate": 0.05,
+      "min_requests_per_version": 200
+    }
+  },
+  {
+    "time_s": 300,
+    "from": "canary_5pct",
+    "to": "v1_only",
+    "reason": "v2 p95 exceeds 100 ms; rollback candidate",
+    "n": 4000,
+    "limits_checked": {
+      "p95_ms": 100.0,
+      "error_rate": 0.01,
+      "degraded_rate": 0.05,
+      "min_requests_per_version": 200
+    }
+  }
+]

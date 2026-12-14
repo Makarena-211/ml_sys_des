@@ -1,0 +1,13 @@
+{
+  "baseline": {
+    "n": 2000,
+    "p95_ms": 40.0,
+    "contract_break": false
+  },
+  "incident": {
+    "n": 2000,
+    "p95_ms": 150.0,
+    "contract_break": true,
+    "action": "halt candidate, restore feature pipeline; do not retrain on zeros"
+  }
+}

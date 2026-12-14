@@ -1,0 +1,96 @@
+{
+  "code_version": "lab4-v1",
+  "data_version": "provided-synthetic-v1",
+  "rules_frozen_before_test": true,
+  "labeling_functions": 7,
+  "lf_summary": {
+    "lf_маломерит_context_30": {
+      "coverage": 0.03333333333333333,
+      "overlap": 0.006666666666666667,
+      "conflict": 0.0,
+      "accuracy": 1.0
+    },
+    "lf_маломерит_134": {
+      "coverage": 0.14666666666666667,
+      "overlap": 0.0,
+      "conflict": 0.0,
+      "accuracy": 1.0
+    },
+    "lf_большемерит_162": {
+      "coverage": 0.07333333333333333,
+      "overlap": 0.0,
+      "conflict": 0.0,
+      "accuracy": 1.0
+    },
+    "lf_маломерит_context_70": {
+      "coverage": 0.006666666666666667,
+      "overlap": 0.006666666666666667,
+      "conflict": 0.0,
+      "accuracy": 1.0
+    },
+    "lf_нет_54": {
+      "coverage": 0.22,
+      "overlap": 0.22,
+      "conflict": 0.0,
+      "accuracy": 1.0
+    },
+    "lf_нет_41": {
+      "coverage": 0.18,
+      "overlap": 0.18,
+      "conflict": 0.0,
+      "accuracy": 1.0
+    },
+    "lf_нет_context": {
+      "coverage": 0.7466666666666667,
+      "overlap": 0.22,
+      "conflict": 0.0,
+      "accuracy": 1.0
+    }
+  },
+  "test_metrics": {
+    "direct_majority_vote": {
+      "macro_f1": 0.9679739180164724,
+      "recall_маломерит": 1.0,
+      "recall_большемерит": 0.8372093023255814,
+      "recall_нет": 1.0,
+      "coverage": 1.0,
+      "abstentions": 0
+    },
+    "model_on_150_dev": {
+      "macro_f1": 0.7038489469862018,
+      "recall_маломерит": 0.6956521739130435,
+      "recall_большемерит": 0.23255813953488372,
+      "recall_нет": 0.9978494623655914,
+      "coverage": 1.0,
+      "abstentions": 0
+    },
+    "model_on_8000_weak": {
+      "macro_f1": 0.9130579642603885,
+      "recall_маломерит": 0.8478260869565217,
+      "recall_большемерит": 0.9302325581395349,
+      "recall_нет": 1.0,
+      "coverage": 1.0,
+      "abstentions": 0
+    }
+  },
+  "llm": {
+    "macro_f1": 0.9280155181794526,
+    "recall_маломерит": 0.9347826086956522,
+    "recall_большемерит": 0.8837209302325582,
+    "recall_нет": 0.9741935483870968,
+    "cohen_kappa": 0.8987215429552761,
+    "format_abstentions": 5
+  },
+  "human_routing": {
+    "disputed_share": 0.05,
+    "agreement_share": 0.95,
+    "agreement_accuracy": 1.0,
+    "projected_reviews": 1000,
+    "seconds_per_review_per_annotator": 15,
+    "annotators_per_review": 3,
+    "rubles_per_hour": 600,
+    "projected_manual_hours": 12.5,
+    "projected_cost_rubles": 7500.0
+  },
+  "conclusion": "Weak supervision uses all 8000 unlabeled texts and substantially improves the small-dev baseline; neutral default rules cover non-size reviews while directional rules preserve the rare classes."
+}

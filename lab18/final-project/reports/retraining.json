@@ -1,0 +1,17 @@
+{
+  "as_of": "2026-01-31 00:02:00+00:00",
+  "eligible_mature_rows": 169551,
+  "train_rows": 135640,
+  "validation_rows": 33911,
+  "incumbent_brier": 0.0049221430110049915,
+  "candidate_brier": 0.004899915583471576,
+  "candidate_minus_incumbent_brier": -2.222742753341545e-05,
+  "candidate_auc": 0.8140231062389327,
+  "incumbent_auc": 0.8281273586498822,
+  "gates": {
+    "brier_delta_at_most": 0.0005,
+    "auc_drop_at_most": 0.02
+  },
+  "decision": "candidate_ready_for_shadow",
+  "note": "candidate is not automatically promoted; must pass shadow/canary and service checks"
+}

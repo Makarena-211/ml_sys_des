@@ -1,0 +1,53 @@
+{
+  "experiment_id": "lab-002-v1",
+  "code_version": "1.0.0",
+  "data_version": "synthetic-events-v1",
+  "seed": 42,
+  "dataset": {
+    "events": 20000,
+    "products": 100,
+    "window_seconds": 600
+  },
+  "environment": {
+    "python": "3.14.5",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O"
+  },
+  "primary_metric": {
+    "name": "streaming_throughput",
+    "value": 103271.09007849974,
+    "unit": "events_per_second"
+  },
+  "latency_ms": {
+    "batch": {
+      "p50": 19.397541997022927,
+      "p95": 26.71199999167584,
+      "p99": 26.71199999167584,
+      "runs": [
+        19.397541997022927,
+        19.350416027009487,
+        26.71199999167584,
+        19.97887500328943,
+        19.086250016698614
+      ]
+    },
+    "streaming": {
+      "p50": 193.66504202480428,
+      "p95": 196.78237498737872,
+      "p99": 196.78237498737872,
+      "runs": [
+        192.1587079996243,
+        188.16170797799714,
+        194.29391701123677,
+        193.66504202480428,
+        196.78237498737872
+      ]
+    }
+  },
+  "guardrails": [
+    "batch and streaming count the same unique events",
+    "p99 stays below 500 ms for the 20,000-event fixture"
+  ],
+  "decision": "accept",
+  "hypothesis": "Stateful streaming avoids rebuilding a full DataFrame per event, while batch remains the reference.",
+  "controlled_change": "Compare implementations on one deterministic dataset; no algorithmic changes during measurement."
+}

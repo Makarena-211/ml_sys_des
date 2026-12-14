@@ -1,0 +1,24 @@
+{
+  "rows": 10000,
+  "batch_size": 32,
+  "model_artifact_bytes": 3222,
+  "scalar": {
+    "wall_s": 2.0738845829619095,
+    "rows_per_s": 4821.869106003026,
+    "p50_single_call_ms": 0.205958,
+    "p95_single_call_ms": 0.22183604999999998
+  },
+  "microbatch": {
+    "wall_s": 0.06045629200525582,
+    "rows_per_s": 165408.75512396032,
+    "p50_batch_ms": 0.184541,
+    "p95_batch_ms": 0.1971248,
+    "p95_amortized_per_row_ms": 0.00616015
+  },
+  "throughput_speedup": 34.303866713850304,
+  "quality": {
+    "max_abs_score_delta": 0.0,
+    "same_scorer": true,
+    "note": "identical model and rows; vectorized batches; does not include HTTP overhead"
+  }
+}

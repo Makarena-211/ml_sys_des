@@ -1,0 +1,53 @@
+{
+  "seed": 2026,
+  "versions": {
+    "torch": "2.14.1",
+    "lightgbm": "4.7.0",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "sklearn": "1.7.2"
+  },
+  "overfit_64": {
+    "initial_loss": 0.4825775623321533,
+    "final_loss": 0.012550802901387215
+  },
+  "unknown_category_indices": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ]
+  ],
+  "resume": {
+    "step": 74,
+    "max_last_weight_difference": 0.0,
+    "max_best_weight_difference": 0.0,
+    "max_difference_without_optimizer": 0.06567096710205078,
+    "history_equal": true
+  },
+  "comparison": [
+    {
+      "model": "MLP",
+      "pr_auc": 0.3698334322794218,
+      "log_loss": 0.4572415651123865,
+      "train_seconds": 0.06401395797729492,
+      "best_epoch": 5.0,
+      "last_epoch": 9.0,
+      "best_iteration": null,
+      "last_iteration": null
+    },
+    {
+      "model": "LightGBM",
+      "pr_auc": 0.4053217778554077,
+      "log_loss": 0.4430180904287421,
+      "train_seconds": 0.02838904201053083,
+      "best_epoch": null,
+      "last_epoch": null,
+      "best_iteration": 39.0,
+      "last_iteration": 39.0
+    }
+  ]
+}

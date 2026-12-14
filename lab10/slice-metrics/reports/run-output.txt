@@ -1,0 +1,56 @@
+{
+  "n": 7260,
+  "returns": 2407,
+  "brier_a": 0.22018569528949938,
+  "brier_b": 0.20126313530127224,
+  "overall": {
+    "delta": 0.018922559988227144,
+    "low": 0.014375039424155887,
+    "high": 0.023136568348534642
+  },
+  "ece_a": 0.017951706607864992,
+  "ece_b": 0.06977170477400825,
+  "decision": {
+    "release": false,
+    "reasons": [
+      "account_group=new & payment_method=cash_on_delivery: lower bound -0.1321701434897232 below -0.01"
+    ]
+  },
+  "without_mandatory_slice": {
+    "release": true,
+    "reasons": []
+  }
+}
+                                              slice    n  positives  brier_a  brier_b     delta       low      high  p_value  p_adjusted                 status
+                                  account_group=new 1773        569 0.215219 0.217161 -0.001942 -0.013087  0.009164 0.730063    1.000000 no_regression_evidence
+                                  account_group=old 5487       1838 0.221791 0.196126  0.025665  0.021158  0.030412 0.000000    0.000000 no_regression_evidence
+                                     region=central 2431        805 0.220768 0.205954  0.014813  0.006485  0.022706 0.000184    0.005327 no_regression_evidence
+                                        region=east 2344        789 0.221786 0.204072  0.017713  0.009423  0.025516 0.000011    0.000319 no_regression_evidence
+                                       region=north 2485        813 0.218107 0.194024  0.024083  0.016907  0.031127 0.000000    0.000000 no_regression_evidence
+                                payment_method=card 3660       1198 0.219369 0.194835  0.024534  0.019117  0.030201 0.000000    0.000000 no_regression_evidence
+                    payment_method=cash_on_delivery 1805        629 0.225726 0.222248  0.003478 -0.007173  0.014322 0.533727    1.000000 no_regression_evidence
+                              payment_method=wallet 1795        580 0.216279 0.193268  0.023012  0.015412  0.030495 0.000000    0.000000 no_regression_evidence
+                                   category=clothes 1967        684 0.227033 0.206576  0.020457  0.010896  0.029624 0.000010    0.000292 no_regression_evidence
+                                      category=home 2017        690 0.225214 0.203238  0.021975  0.013133  0.030985 0.000001    0.000029 no_regression_evidence
+                                  category=noise_00  100         28 0.230862 0.213566  0.017296 -0.011175  0.046104 0.249666    1.000000 no_regression_evidence
+                                  category=noise_01  100         27 0.165585 0.190942 -0.025357 -0.051773 -0.001439 0.054730    1.000000 no_regression_evidence
+                                  category=noise_02  100         29 0.224703 0.209471  0.015232 -0.015925  0.048234 0.355166    1.000000 no_regression_evidence
+                                  category=noise_03  100         28 0.213488 0.195155  0.018333 -0.008787  0.046111 0.207680    1.000000 no_regression_evidence
+                                  category=noise_04  100         26 0.208571 0.210294 -0.001723 -0.027854  0.025762 0.899628    1.000000 no_regression_evidence
+                                  category=noise_05  100         34 0.197730 0.228642 -0.030912 -0.056940 -0.004881 0.023035    0.668009 no_regression_evidence
+                                  category=noise_06  100         26 0.222158 0.226728 -0.004569 -0.034048  0.024634 0.763059    1.000000 no_regression_evidence
+                                  category=noise_07  100         29 0.190682 0.182870  0.007812 -0.017322  0.034970 0.566060    1.000000 no_regression_evidence
+                                  category=noise_08  100         34 0.206608 0.215421 -0.008813 -0.032788  0.017715 0.498079    1.000000 no_regression_evidence
+                                  category=noise_09  100         24 0.173787 0.179010 -0.005223 -0.035764  0.026410 0.741317    1.000000 no_regression_evidence
+                                  category=noise_10  100         26 0.179652 0.160534  0.019118 -0.006744  0.047952 0.166032    1.000000 no_regression_evidence
+                                  category=noise_11  100         27 0.160351 0.177313 -0.016962 -0.043553  0.009442 0.200421    1.000000 no_regression_evidence
+                                     category=shoes 2016        679 0.223252 0.195502  0.027750  0.019266  0.036468 0.000000    0.000000 no_regression_evidence
+                                    category=tiny_0   20          7      NaN      NaN       NaN       NaN       NaN      NaN         NaN      insufficient_data
+                                    category=tiny_1   20          6      NaN      NaN       NaN       NaN       NaN      NaN         NaN      insufficient_data
+                                    category=tiny_2   20          3      NaN      NaN       NaN       NaN       NaN      NaN         NaN      insufficient_data
+            account_group=new & payment_method=card  923        306 0.221112 0.188736  0.032376  0.021157  0.043321 0.000000    0.000001 no_regression_evidence
+account_group=new & payment_method=cash_on_delivery  405        126 0.209598 0.307128 -0.097529 -0.132170 -0.062170 0.000000    0.000002             regression
+          account_group=new & payment_method=wallet  445        137 0.208111 0.194240  0.013871 -0.002003  0.029453 0.079286    1.000000 no_regression_evidence
+            account_group=old & payment_method=card 2737        892 0.218781 0.196892  0.021889  0.015160  0.028422 0.000000    0.000000 no_regression_evidence
+account_group=old & payment_method=cash_on_delivery 1400        503 0.230392 0.197694  0.032698  0.023424  0.042033 0.000000    0.000000 no_regression_evidence
+          account_group=old & payment_method=wallet 1350        443 0.218972 0.192947  0.026025  0.016708  0.035902 0.000000    0.000001 no_regression_evidence

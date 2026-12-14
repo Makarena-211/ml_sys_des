@@ -1,0 +1,125 @@
+{
+  "code_version": "lab4-v1",
+  "data_version": "provided-synthetic-v1",
+  "rules_frozen_before_test": true,
+  "labeling_functions": 6,
+  "lf_summary": {
+    "lf_malo_explicit": {
+      "coverage": 0.03333333333333333,
+      "overlap": 0.006666666666666667,
+      "conflict": 0.006666666666666667,
+      "accuracy": 1.0
+    },
+    "lf_malo_tight": {
+      "coverage": 0.14666666666666667,
+      "overlap": 0.013333333333333334,
+      "conflict": 0.013333333333333334,
+      "accuracy": 1.0
+    },
+    "lf_bolshe_explicit": {
+      "coverage": 0.07333333333333333,
+      "overlap": 0.013333333333333334,
+      "conflict": 0.013333333333333334,
+      "accuracy": 1.0
+    },
+    "lf_neutral_fit": {
+      "coverage": 0.22,
+      "overlap": 0.22,
+      "conflict": 0.0,
+      "accuracy": 1.0
+    },
+    "lf_neutral_review": {
+      "coverage": 0.2733333333333333,
+      "overlap": 0.07333333333333333,
+      "conflict": 0.03333333333333333,
+      "accuracy": 0.8780487804878049
+    },
+    "lf_neutral_context": {
+      "coverage": 0.26666666666666666,
+      "overlap": 0.23333333333333334,
+      "conflict": 0.0,
+      "accuracy": 1.0
+    }
+  },
+  "test_metrics": {
+    "direct_majority_vote": {
+      "macro_f1": 0.6839795432849122,
+      "recall_маломерит": 0.6956521739130435,
+      "recall_большемерит": 0.5581395348837209,
+      "recall_нет": 0.35053763440860214,
+      "coverage": 0.4266666666666667,
+      "abstentions": 344
+    },
+    "model_on_150_dev": {
+      "macro_f1": 0.7038489469862018,
+      "recall_маломерит": 0.6956521739130435,
+      "recall_большемерит": 0.23255813953488372,
+      "recall_нет": 0.9978494623655914,
+      "coverage": 1.0,
+      "abstentions": 0
+    },
+    "model_on_8000_weak": {
+      "macro_f1": 0.8167126389265063,
+      "recall_маломерит": 0.8478260869565217,
+      "recall_большемерит": 0.5581395348837209,
+      "recall_нет": 0.9827956989247312,
+      "coverage": 1.0,
+      "abstentions": 0
+    }
+  },
+  "llm": {
+    "macro_f1": 0.9280155181794526,
+    "recall_маломерит": 0.9347826086956522,
+    "recall_большемерит": 0.8837209302325582,
+    "recall_нет": 0.9741935483870968,
+    "cohen_kappa": 0.8987215429552761,
+    "format_abstentions": 5,
+    "systematic_error_bolshe": {
+      "n_true": 43,
+      "n_errors": 5,
+      "error_share": 0.11627906976744186,
+      "error_direction": {
+        "нет": 5
+      },
+      "examples": [
+        {
+          "review_id": "te00166",
+          "text": "брала свой 38-й взяла на размер меньше и не пожалела доставили быстро пришлось менять",
+          "llm_label": "нет"
+        },
+        {
+          "review_id": "te00190",
+          "text": "Брала свой 38-й, взяла на размер меньше и не пожалела, доставили быстро. Буду возвращать.",
+          "llm_label": "нет"
+        },
+        {
+          "review_id": "te00351",
+          "text": "Заказала по таблице, взяла на размер меньше и не пожалела. Спасибо продавцу!",
+          "llm_label": "нет"
+        },
+        {
+          "review_id": "te00420",
+          "text": "Взял как обычно 42, берите на размер меньше. В целом довольна.",
+          "llm_label": "нет"
+        },
+        {
+          "review_id": "te00484",
+          "text": "Брала свой 38-й, взяла на размер меньше и не пожалела, подошва мягкая. В целом довольна.",
+          "llm_label": "нет"
+        }
+      ]
+    }
+  },
+  "human_routing": {
+    "disputed_share": 0.605,
+    "agreement_share": 0.395,
+    "agreement_accuracy": 1.0,
+    "projected_reviews": 12100,
+    "seconds_per_review_per_annotator": 15,
+    "annotators_per_review": 3,
+    "rubles_per_hour": 600,
+    "projected_manual_hours": 151.25,
+    "projected_cost_rubles": 90750.0
+  },
+  "conclusion": "Weak supervision uses all 8000 unlabeled texts and substantially improves the small-dev baseline; neutral default rules cover non-size reviews while directional rules preserve the rare classes."
+}

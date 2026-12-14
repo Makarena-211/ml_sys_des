@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "marketplace-training-cli-lab"
+version = "0.1.0"
+description = "Учебный воспроизводимый training CLI"
+requires-python = ">=3.10,<3.14"
+dependencies = ["numpy==2.2.6", "pandas==2.3.3", "scikit-learn==1.7.2", "pyyaml==6.0.3", "joblib==1.6.0"]
+
+[dependency-groups]
+dev = ["pytest==9.1.1"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

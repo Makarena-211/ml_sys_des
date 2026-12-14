@@ -1,0 +1,13 @@
+start_s,end_s,scenario,version,n,errors,error_rate,degraded,degraded_rate,p95_ms
+0,60,baseline,v1,4000,0,0.0,0,0.0,40.0
+0,60,baseline,v2,0,0,0.0,0,0.0,
+60,120,canary,v1,3800,0,0.0,0,0.0,40.0
+60,120,canary,v2,200,0,0.0,0,0.0,45.0
+120,180,source_outage,v1,3800,0,0.0,3800,1.0,60.0
+120,180,source_outage,v2,200,0,0.0,200,1.0,60.0
+180,240,source_recovered,v1,3800,0,0.0,0,0.0,40.0
+180,240,source_recovered,v2,200,0,0.0,0,0.0,45.0
+240,300,v2_slow,v1,3800,0,0.0,0,0.0,40.0
+240,300,v2_slow,v2,200,0,0.0,0,0.0,150.0
+300,360,post_rollback,v1,4000,0,0.0,0,0.0,40.0
+300,360,post_rollback,v2,0,0,0.0,0,0.0,

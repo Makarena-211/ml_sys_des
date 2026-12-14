@@ -1,0 +1,13 @@
+{
+  "numeric": ["price", "activity_z", "basket_z", "score"],
+  "categorical": ["payment"],
+  "domain_columns": ["activity_z", "basket_z"],
+  "bins": 10,
+  "alpha": 0.01,
+  "psi_threshold": 0.08,
+  "tv_threshold": 0.1,
+  "auc_threshold": 0.75,
+  "consecutive_days": 3,
+  "min_size": 100,
+  "contracts": {"activity_z": {"min_std": 0.05}}
+}

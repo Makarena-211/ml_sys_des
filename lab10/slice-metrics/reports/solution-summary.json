@@ -1,0 +1,23 @@
+{
+  "n": 7260,
+  "returns": 2407,
+  "brier_a": 0.22018569528949938,
+  "brier_b": 0.20126313530127224,
+  "overall": {
+    "delta": 0.018922559988227144,
+    "low": 0.014375039424155887,
+    "high": 0.023136568348534642
+  },
+  "ece_a": 0.017951706607864992,
+  "ece_b": 0.06977170477400825,
+  "decision": {
+    "release": false,
+    "reasons": [
+      "account_group=new & payment_method=cash_on_delivery: lower bound -0.1321701434897232 below -0.01"
+    ]
+  },
+  "without_mandatory_slice": {
+    "release": true,
+    "reasons": []
+  }
+}

@@ -1,0 +1,686 @@
+{
+  "healthy": {
+    "status": "promoted",
+    "active_share": 1.0,
+    "journal": [
+      {
+        "window_id": 0,
+        "share": 0.01,
+        "stable": {
+          "n": 49463,
+          "errors": 97,
+          "successes": 49366,
+          "error_rate": 0.001961061803772517,
+          "p99_ms": 53.81387289119689,
+          "review_rate": 0.0021834502557467198,
+          "score_hist": [
+            12932,
+            9459,
+            12381,
+            10316,
+            4170,
+            108
+          ],
+          "psi": 0.0
+        },
+        "canary": {
+          "n": 537,
+          "errors": 0,
+          "successes": 537,
+          "error_rate": 0.0,
+          "p99_ms": 51.09846666110185,
+          "review_rate": 0.00186219739292365,
+          "score_hist": [
+            124,
+            103,
+            146,
+            112,
+            51,
+            1
+          ],
+          "psi": 0.007079498844669874
+        },
+        "decision": "wait",
+        "reasons": [
+          "hold_duration"
+        ],
+        "error_p": 1.0,
+        "error_alpha": 0.003125
+      },
+      {
+        "window_id": 1,
+        "share": 0.01,
+        "stable": {
+          "n": 49479,
+          "errors": 92,
+          "successes": 49387,
+          "error_rate": 0.0018593746842094625,
+          "p99_ms": 53.92241985038609,
+          "review_rate": 0.0018189534954223003,
+          "score_hist": [
+            12635,
+            9526,
+            12419,
+            10623,
+            4094,
+            90
+          ],
+          "psi": 0.0
+        },
+        "canary": {
+          "n": 521,
+          "errors": 0,
+          "successes": 521,
+          "error_rate": 0.0,
+          "p99_ms": 52.68970634664502,
+          "review_rate": 0.005758157389635317,
+          "score_hist": [
+            134,
+            88,
+            142,
+            117,
+            37,
+            3
+          ],
+          "psi": 0.01311087141731571
+        },
+        "decision": "continue",
+        "reasons": [
+          "checks_passed"
+        ],
+        "error_p": 1.0,
+        "error_alpha": 0.003125
+      },
+      {
+        "window_id": 2,
+        "share": 0.05,
+        "stable": {
+          "n": 47468,
+          "errors": 87,
+          "successes": 47381,
+          "error_rate": 0.001832813685008848,
+          "p99_ms": 53.63841094059476,
+          "review_rate": 0.0017274795651807534,
+          "score_hist": [
+            12179,
+            9230,
+            12009,
+            9873,
+            4008,
+            82
+          ],
+          "psi": 0.0
+        },
+        "canary": {
+          "n": 2532,
+          "errors": 1,
+          "successes": 2531,
+          "error_rate": 0.00039494470774091627,
+          "p99_ms": 53.38560741774592,
+          "review_rate": 0.001184834123222749,
+          "score_hist": [
+            642,
+            491,
+            636,
+            539,
+            220,
+            3
+          ],
+          "psi": 0.0003207545463488838
+        },
+        "decision": "wait",
+        "reasons": [
+          "hold_duration"
+        ],
+        "error_p": 0.9897163785027758,
+        "error_alpha": 0.003125
+      },
+      {
+        "window_id": 3,
+        "share": 0.05,
+        "stable": {
+          "n": 47473,
+          "errors": 88,
+          "successes": 47385,
+          "error_rate": 0.0018536852526699387,
+          "p99_ms": 53.81060247362823,
+          "review_rate": 0.0016851684115181261,
+          "score_hist": [
+            12304,
+            9220,
+            11829,
+            9957,
+            3995,
+            80
+          ],
+          "psi": 0.0
+        },
+        "canary": {
+          "n": 2527,
+          "errors": 5,
+          "successes": 2522,
+          "error_rate": 0.0019786307874950534,
+          "p99_ms": 53.694081990457995,
+          "review_rate": 0.001187178472497032,
+          "score_hist": [
+            684,
+            487,
+            589,
+            532,
+            227,
+            3
+          ],
+          "psi": 0.002036907588646987
+        },
+        "decision": "continue",
+        "reasons": [
+          "checks_passed"
+        ],
+        "error_p": 0.5089063657536173,
+        "error_alpha": 0.003125
+      },
+      {
+        "window_id": 4,
+        "share": 0.25,
+        "stable": {
+          "n": 37517,
+          "errors": 59,
+          "successes": 37458,
+          "error_rate": 0.001572620412079857,
+          "p99_ms": 53.663046624907636,
+          "review_rate": 0.0018125116613801743,
+          "score_hist": [
+            9755,
+            7223,
+            9432,
+            7862,
+            3118,
+            68
+          ],
+          "psi": 0.0
+        },
+        "canary": {
+          "n": 12483,
+          "errors": 16,
+          "successes": 12467,
+          "error_rate": 0.0012817431707121685,
+          "p99_ms": 53.95489914269839,
+          "review_rate": 0.0017623968597292317,
+          "score_hist": [
+            3217,
+            2362,
+            3171,
+            2660,
+            1035,
+            22
+          ],
+          "psi": 0.00016473843970976442
+        },
+        "decision": "wait",
+        "reasons": [
+          "hold_duration"
+        ],
+        "error_p": 0.8037492847323642,
+        "error_alpha": 0.003125
+      },
+      {
+        "window_id": 5,
+        "share": 0.25,
+        "stable": {
+          "n": 37520,
+          "errors": 72,
+          "successes": 37448,
+          "error_rate": 0.0019189765458422175,
+          "p99_ms": 54.028107619664084,
+          "review_rate": 0.002318763326226013,
+          "score_hist": [
+            9653,
+            7405,
+            9343,
+            7790,
+            3170,
+            87
+          ],
+          "psi": 0.0
+        },
+        "canary": {
+          "n": 12480,
+          "errors": 21,
+          "successes": 12459,
+          "error_rate": 0.0016826923076923078,
+          "p99_ms": 54.1928139201102,
+          "review_rate": 0.0019230769230769232,
+          "score_hist": [
+            3191,
+            2391,
+            3232,
+            2557,
+            1064,
+            24
+          ],
+          "psi": 0.0006795849879800065
+        },
+        "decision": "continue",
+        "reasons": [
+          "checks_passed"
+        ],
+        "error_p": 0.7384633155013409,
+        "error_alpha": 0.003125
+      },
+      {
+        "window_id": 6,
+        "share": 1.0,
+        "stable": {
+          "n": 50000,
+          "errors": 108,
+          "successes": 49892,
+          "error_rate": 0.00216,
+          "p99_ms": 54.311976883231495,
+          "review_rate": 0.0017,
+          "score_hist": [
+            12859,
+            9752,
+            12428,
+            10504,
+            4264,
+            85
+          ],
+          "psi": 0.0
+        },
+        "canary": {
+          "n": 50000,
+          "errors": 87,
+          "successes": 49913,
+          "error_rate": 0.00174,
+          "p99_ms": 53.885203878420754,
+          "review_rate": 0.00186,
+          "score_hist": [
+            12975,
+            9696,
+            12295,
+            10540,
+            4314,
+            93
+          ],
+          "psi": 8.431581139483414e-05
+        },
+        "decision": "wait",
+        "reasons": [
+          "hold_duration"
+        ],
+        "error_p": 0.9427160325055399,
+        "error_alpha": 0.003125
+      },
+      {
+        "window_id": 7,
+        "share": 1.0,
+        "stable": {
+          "n": 50000,
+          "errors": 100,
+          "successes": 49900,
+          "error_rate": 0.002,
+          "p99_ms": 53.84393349707483,
+          "review_rate": 0.00164,
+          "score_hist": [
+            12951,
+            9624,
+            12461,
+            10528,
+            4254,
+            82
+          ],
+          "psi": 0.0
+        },
+        "canary": {
+          "n": 50000,
+          "errors": 102,
+          "successes": 49898,
+          "error_rate": 0.00204,
+          "p99_ms": 54.13606343976027,
+          "review_rate": 0.00188,
+          "score_hist": [
+            13006,
+            9653,
+            12252,
+            10704,
+            4189,
+            94
+          ],
+          "psi": 0.00018843696138230633
+        },
+        "decision": "continue",
+        "reasons": [
+          "checks_passed"
+        ],
+        "error_p": 0.47193687899013487,
+        "error_alpha": 0.003125
+      }
+    ]
+  },
+  "errors": {
+    "status": "rolled_back",
+    "active_share": 0.0,
+    "journal": [
+      {
+        "window_id": 0,
+        "share": 0.01,
+        "stable": {
+          "n": 49463,
+          "errors": 97,
+          "successes": 49366,
+          "error_rate": 0.001961061803772517,
+          "p99_ms": 53.81387289119689,
+          "review_rate": 0.0021834502557467198,
+          "score_hist": [
+            12932,
+            9459,
+            12381,
+            10316,
+            4170,
+            108
+          ],
+          "psi": 0.0
+        },
+        "canary": {
+          "n": 537,
+          "errors": 17,
+          "successes": 520,
+          "error_rate": 0.03165735567970205,
+          "p99_ms": 100.0,
+          "review_rate": 0.00186219739292365,
+          "score_hist": [
+            120,
+            100,
+            143,
+            106,
+            50,
+            1
+          ],
+          "psi": 0.008102715090620759
+        },
+        "decision": "rollback",
+        "reasons": [
+          "error_rate"
+        ],
+        "error_p": 7.458387268103063e-15,
+        "error_alpha": 0.003125
+      }
+    ]
+  },
+  "drift": {
+    "status": "rolled_back",
+    "active_share": 0.0,
+    "journal": [
+      {
+        "window_id": 0,
+        "share": 0.01,
+        "stable": {
+          "n": 49463,
+          "errors": 97,
+          "successes": 49366,
+          "error_rate": 0.001961061803772517,
+          "p99_ms": 53.81387289119689,
+          "review_rate": 0.0021834502557467198,
+          "score_hist": [
+            12932,
+            9459,
+            12381,
+            10316,
+            4170,
+            108
+          ],
+          "psi": 0.0
+        },
+        "canary": {
+          "n": 537,
+          "errors": 0,
+          "successes": 537,
+          "error_rate": 0.0,
+          "p99_ms": 51.09846666110185,
+          "review_rate": 0.00186219739292365,
+          "score_hist": [
+            124,
+            103,
+            146,
+            112,
+            51,
+            1
+          ],
+          "psi": 0.007079498844669874
+        },
+        "decision": "wait",
+        "reasons": [
+          "hold_duration"
+        ],
+        "error_p": 1.0,
+        "error_alpha": 0.003125
+      },
+      {
+        "window_id": 1,
+        "share": 0.01,
+        "stable": {
+          "n": 49479,
+          "errors": 92,
+          "successes": 49387,
+          "error_rate": 0.0018593746842094625,
+          "p99_ms": 53.92241985038609,
+          "review_rate": 0.0018189534954223003,
+          "score_hist": [
+            12635,
+            9526,
+            12419,
+            10623,
+            4094,
+            90
+          ],
+          "psi": 0.0
+        },
+        "canary": {
+          "n": 521,
+          "errors": 0,
+          "successes": 521,
+          "error_rate": 0.0,
+          "p99_ms": 52.68970634664502,
+          "review_rate": 0.005758157389635317,
+          "score_hist": [
+            123,
+            81,
+            146,
+            115,
+            53,
+            3
+          ],
+          "psi": 0.023069894423410717
+        },
+        "decision": "continue",
+        "reasons": [
+          "checks_passed"
+        ],
+        "error_p": 1.0,
+        "error_alpha": 0.003125
+      },
+      {
+        "window_id": 2,
+        "share": 0.05,
+        "stable": {
+          "n": 47468,
+          "errors": 87,
+          "successes": 47381,
+          "error_rate": 0.001832813685008848,
+          "p99_ms": 53.63841094059476,
+          "review_rate": 0.0017274795651807534,
+          "score_hist": [
+            12179,
+            9230,
+            12009,
+            9873,
+            4008,
+            82
+          ],
+          "psi": 0.0
+        },
+        "canary": {
+          "n": 2532,
+          "errors": 1,
+          "successes": 2531,
+          "error_rate": 0.00039494470774091627,
+          "p99_ms": 53.38560741774592,
+          "review_rate": 0.005134281200631911,
+          "score_hist": [
+            552,
+            436,
+            620,
+            596,
+            314,
+            13
+          ],
+          "psi": 0.031940656918237054
+        },
+        "decision": "wait",
+        "reasons": [
+          "hold_duration"
+        ],
+        "error_p": 0.9897163785027758,
+        "error_alpha": 0.003125
+      },
+      {
+        "window_id": 3,
+        "share": 0.05,
+        "stable": {
+          "n": 47473,
+          "errors": 88,
+          "successes": 47385,
+          "error_rate": 0.0018536852526699387,
+          "p99_ms": 53.81060247362823,
+          "review_rate": 0.0016851684115181261,
+          "score_hist": [
+            12304,
+            9220,
+            11829,
+            9957,
+            3995,
+            80
+          ],
+          "psi": 0.0
+        },
+        "canary": {
+          "n": 2527,
+          "errors": 5,
+          "successes": 2522,
+          "error_rate": 0.0019786307874950534,
+          "p99_ms": 53.694081990457995,
+          "review_rate": 0.01226751088246933,
+          "score_hist": [
+            540,
+            423,
+            582,
+            574,
+            372,
+            31
+          ],
+          "psi": 0.07251904029352743
+        },
+        "decision": "continue",
+        "reasons": [
+          "checks_passed"
+        ],
+        "error_p": 0.5089063657536173,
+        "error_alpha": 0.003125
+      },
+      {
+        "window_id": 4,
+        "share": 0.25,
+        "stable": {
+          "n": 37517,
+          "errors": 59,
+          "successes": 37458,
+          "error_rate": 0.001572620412079857,
+          "p99_ms": 53.663046624907636,
+          "review_rate": 0.0018125116613801743,
+          "score_hist": [
+            9755,
+            7223,
+            9432,
+            7862,
+            3118,
+            68
+          ],
+          "psi": 0.0
+        },
+        "canary": {
+          "n": 12483,
+          "errors": 16,
+          "successes": 12467,
+          "error_rate": 0.0012817431707121685,
+          "p99_ms": 53.95489914269839,
+          "review_rate": 0.01209645117359609,
+          "score_hist": [
+            2376,
+            1905,
+            2870,
+            3140,
+            2025,
+            151
+          ],
+          "psi": 0.11317413770976922
+        },
+        "decision": "rollback",
+        "reasons": [
+          "score_psi"
+        ],
+        "error_p": 0.8037492847323642,
+        "error_alpha": 0.003125
+      }
+    ]
+  },
+  "latency": {
+    "status": "rolled_back",
+    "active_share": 0.0,
+    "journal": [
+      {
+        "window_id": 0,
+        "share": 0.01,
+        "stable": {
+          "n": 49463,
+          "errors": 97,
+          "successes": 49366,
+          "error_rate": 0.001961061803772517,
+          "p99_ms": 53.81387289119689,
+          "review_rate": 0.0021834502557467198,
+          "score_hist": [
+            12932,
+            9459,
+            12381,
+            10316,
+            4170,
+            108
+          ],
+          "psi": 0.0
+        },
+        "canary": {
+          "n": 537,
+          "errors": 0,
+          "successes": 537,
+          "error_rate": 0.0,
+          "p99_ms": 111.09846666110185,
+          "review_rate": 0.00186219739292365,
+          "score_hist": [
+            124,
+            103,
+            146,
+            112,
+            51,
+            1
+          ],
+          "psi": 0.007079498844669874
+        },
+        "decision": "rollback",
+        "reasons": [
+          "latency_p99"
+        ],
+        "error_p": 1.0,
+        "error_alpha": 0.003125
+      }
+    ]
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "task": "monthly fraud review triage",
+  "seed": 2026,
+  "label_delay_days": 7,
+  "splits": {
+    "train_rows": 300091,
+    "calibration_rows": 30142,
+    "calibration_total_rows": 60000,
+    "policy_rows": 30146,
+    "policy_total_rows": 60000,
+    "test_rows": 150000,
+    "train_cutoff": "2026-02-19 15:42:00+00:00",
+    "calibration_cutoff_for_maturity": "2026-02-28 16:22:00+00:00",
+    "policy_cutoff_for_maturity": "2026-03-09 17:02:00+00:00",
+    "calibration_range": [
+      "2026-02-19 15:42:00+00:00",
+      "2026-02-28 16:21:47+00:00"
+    ],
+    "policy_range": [
+      "2026-02-28 16:22:00+00:00",
+      "2026-03-09 17:01:47+00:00"
+    ],
+    "test_range": [
+      "2026-03-09 17:02:00+00:00",
+      "2026-04-01 06:41:47+00:00"
+    ],
+    "maturity_rule": "only labels available by the following period cutoff enter train/calibration/policy fit; test labels are evaluated after full maturity"
+  },
+  "calibration_metrics": {
+    "constant": {
+      "n": 30142,
+      "positives": 152,
+      "prevalence": 0.005042797425519209,
+      "roc_auc": 0.5,
+      "pr_auc": 0.005042797425519209,
+      "brier": 0.005017410716339897
+    },
+    "logistic": {
+      "n": 30142,
+      "positives": 152,
+      "prevalence": 0.005042797425519209,
+      "roc_auc": 0.8289642600164968,
+      "pr_auc": 0.043735170858746925,
+      "brier": 0.004883802573322628
+    },
+    "boosted": {
+      "n": 30142,
+      "positives": 152,
+      "prevalence": 0.005042797425519209,
+      "roc_auc": 0.8273456283673506,
+      "pr_auc": 0.039197206908590604,
+      "brier": 0.004906458546761508
+    },
+    "rule": {
+      "n": 30142,
+      "positives": 152,
+      "prevalence": 0.005042797425519209,
+      "roc_auc": 0.7101281567540056,
+      "pr_auc": 0.01840839383232149,
+      "brier": 0.005009743149094286
+    }
+  },
+  "selected_model": "logistic",
+  "policy_threshold": 0.019645424053665546,
+  "policy_validation_cost": {
+    "capacity_reviews": 452,
+    "selected_reviews": 452,
+    "estimated_cost_rub": 1214850
+  },
+  "test_review_policy": "rank top-scored requests under the 3000 per 200000 order cap; the validation threshold is reported for audit but does not replace the global quota allocator",
+  "test_metrics_by_model": {
+    "rule": {
+      "n": 150000,
+      "positives": 1048,
+      "prevalence": 0.006986666666666667,
+      "roc_auc": 0.7236366253189203,
+      "pr_auc": 0.029131127006287564,
+      "brier": 0.006860758426666666,
+      "review_rate": 0.015,
+      "reviews": 2250,
+      "recall": 0.11927480916030535,
+      "false_reviews": 2125,
+      "misses": 923,
+      "realized_cost_rub": 7702750.0
+    },
+    "constant": {
+      "n": 150000,
+      "positives": 1048,
+      "prevalence": 0.006986666666666667,
+      "roc_auc": 0.5,
+      "pr_auc": 0.006986666666666667,
+      "brier": 0.006942481964419219,
+      "review_rate": 0.015,
+      "reviews": 2250,
+      "recall": 0.01431297709923664,
+      "false_reviews": 2235,
+      "misses": 1033,
+      "realized_cost_rub": 8599250.0
+    },
+    "logistic": {
+      "n": 150000,
+      "positives": 1048,
+      "prevalence": 0.006986666666666667,
+      "roc_auc": 0.825673505174473,
+      "pr_auc": 0.06048859282971367,
+      "brier": 0.006746085227918753,
+      "review_rate": 0.015,
+      "reviews": 2250,
+      "recall": 0.19370229007633588,
+      "false_reviews": 2047,
+      "misses": 845,
+      "realized_cost_rub": 7067050.0
+    },
+    "boosted": {
+      "n": 150000,
+      "positives": 1048,
+      "prevalence": 0.006986666666666667,
+      "roc_auc": 0.820355407925869,
+      "pr_auc": 0.05668922973823256,
+      "brier": 0.006751604815946134,
+      "review_rate": 0.015,
+      "reviews": 2250,
+      "recall": 0.18416030534351144,
+      "false_reviews": 2057,
+      "misses": 855,
+      "realized_cost_rub": 7148550.0
+    }
+  },
+  "selected_test": {
+    "n": 150000,
+    "positives": 1048,
+    "prevalence": 0.006986666666666667,
+    "roc_auc": 0.825673505174473,
+    "pr_auc": 0.06048859282971367,
+    "brier": 0.006746085227918753,
+    "review_rate": 0.015,
+    "reviews": 2250,
+    "recall": 0.19370229007633588,
+    "false_reviews": 2047,
+    "misses": 845,
+    "realized_cost_rub": 7067050.0
+  },
+  "test_slices": {
+    "new_accounts": {
+      "n": 8797,
+      "positives": 70,
+      "prevalence": 0.00795725815618961,
+      "roc_auc": 0.8251092668074449,
+      "pr_auc": 0.0784761203610271,
+      "brier": 0.007603611519557811,
+      "review_rate": 0.02182562237126293,
+      "reviews": 192,
+      "recall": 0.22857142857142856,
+      "false_reviews": 176,
+      "misses": 54,
+      "realized_cost_rub": 458400.0
+    },
+    "high_device_risk": {
+      "n": 18187,
+      "positives": 438,
+      "prevalence": 0.024083136306152747,
+      "roc_auc": 0.7790149473981556,
+      "pr_auc": 0.11155709527958685,
+      "brier": 0.022686623400618326,
+      "review_rate": 0.06719085060757685,
+      "reviews": 1222,
+      "recall": 0.3150684931506849,
+      "false_reviews": 1084,
+      "misses": 300,
+      "realized_cost_rub": 2562600.0
+    },
+    "weekend": {
+      "n": 46639,
+      "positives": 307,
+      "prevalence": 0.006582473895237891,
+      "roc_auc": 0.8229975075794838,
+      "pr_auc": 0.052097788826888626,
+      "brier": 0.0063985461671587154,
+      "review_rate": 0.01976886296876005,
+      "reviews": 922,
+      "recall": 0.19543973941368079,
+      "false_reviews": 862,
+      "misses": 247,
+      "realized_cost_rub": 2105300.0
+    }
+  },
+  "temporal_test_periods": [
+    {
+      "period": "pre_shift",
+      "n": 60000,
+      "positives": 266,
+      "prevalence": 0.004433333333333333,
+      "roc_auc": 0.8063091925581859,
+      "pr_auc": 0.024476445082557828,
+      "brier": 0.004376791560555433,
+      "review_rate": 0.0204,
+      "reviews": 1224,
+      "recall": 0.16165413533834586,
+      "false_reviews": 1181,
+      "misses": 223,
+      "realized_cost_rub": 1961150.0
+    },
+    {
+      "period": "post_shift",
+      "n": 90000,
+      "positives": 782,
+      "prevalence": 0.008688888888888888,
+      "roc_auc": 0.8329405819327342,
+      "pr_auc": 0.08644554222596972,
+      "brier": 0.008325614339494298,
+      "review_rate": 0.0114,
+      "reviews": 1026,
+      "recall": 0.20460358056265984,
+      "false_reviews": 866,
+      "misses": 622,
+      "realized_cost_rub": 5105900.0
+    }
+  ],
+  "paired_bootstrap_auc_logistic_vs_boosted": {
+    "estimate": -0.005318097248603992,
+    "ci95": [
+      -0.008949486301978199,
+      -0.0016917232938390484
+    ],
+    "replicates": 1000
+  },
+  "interpretation": "Synthetic results; model choice and review policy require validation on real traffic."
+}

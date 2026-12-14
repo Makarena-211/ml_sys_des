@@ -1,0 +1,29 @@
+{
+  "broken": [
+    {
+      "day": 10,
+      "feature": "activity_z",
+      "kind": "data_quality"
+    },
+    {
+      "day": 12,
+      "feature": "score",
+      "kind": "drift"
+    }
+  ],
+  "correlation": [
+    {
+      "day": 12,
+      "feature": "domain",
+      "kind": "drift"
+    }
+  ],
+  "noise": [],
+  "price": [
+    {
+      "day": 11,
+      "feature": "price",
+      "kind": "drift"
+    }
+  ]
+}

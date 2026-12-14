@@ -1,0 +1,207 @@
+{
+  "requests": 600,
+  "mismatched_requests": 88,
+  "mismatches_by_field": {
+    "category": 4,
+    "price_rub": 80,
+    "views_24h": 6,
+    "views_cat_24h": 2
+  },
+  "max_abs_error": {
+    "hour_sin": 0.0,
+    "hour_cos": 0.0,
+    "minutes_since_last_view": 0.0,
+    "price_rub": 1455905.88
+  },
+  "examples": [
+    {
+      "request_id": "r0012",
+      "field": "price_rub",
+      "offline": 11612.16,
+      "online": 1161216.0
+    },
+    {
+      "request_id": "r0016",
+      "field": "price_rub",
+      "offline": 7059.55,
+      "online": 705955.0
+    },
+    {
+      "request_id": "r0023",
+      "field": "price_rub",
+      "offline": 7378.11,
+      "online": 737811.0
+    },
+    {
+      "request_id": "r0040",
+      "field": "price_rub",
+      "offline": 7763.19,
+      "online": 776319.0
+    },
+    {
+      "request_id": "r0045",
+      "field": "price_rub",
+      "offline": 10955.11,
+      "online": 1095511.0
+    },
+    {
+      "request_id": "r0069",
+      "field": "price_rub",
+      "offline": 10637.86,
+      "online": 1063786.0
+    },
+    {
+      "request_id": "r0070",
+      "field": "price_rub",
+      "offline": 4881.94,
+      "online": 488193.99999999994
+    },
+    {
+      "request_id": "r0081",
+      "field": "price_rub",
+      "offline": 13560.61,
+      "online": 1356061.0
+    },
+    {
+      "request_id": "r0085",
+      "field": "price_rub",
+      "offline": 7681.96,
+      "online": 768196.0
+    },
+    {
+      "request_id": "r0099",
+      "field": "views_24h",
+      "offline": 6,
+      "online": 7
+    }
+  ],
+  "diagnosis": {
+    "5.1 price scaled by 100": {
+      "count": 80,
+      "examples": [
+        {
+          "request_id": "r0012",
+          "app_version": "5.1",
+          "node": "ru-1",
+          "field": "price_rub",
+          "offline": 11612.16,
+          "online": 1161216.0
+        },
+        {
+          "request_id": "r0016",
+          "app_version": "5.1",
+          "node": "ru-1",
+          "field": "price_rub",
+          "offline": 7059.55,
+          "online": 705955.0
+        },
+        {
+          "request_id": "r0023",
+          "app_version": "5.1",
+          "node": "ru-1",
+          "field": "price_rub",
+          "offline": 7378.11,
+          "online": 737811.0
+        },
+        {
+          "request_id": "r0040",
+          "app_version": "5.1",
+          "node": "ru-1",
+          "field": "price_rub",
+          "offline": 7763.19,
+          "online": 776319.0
+        },
+        {
+          "request_id": "r0045",
+          "app_version": "5.1",
+          "node": "ru-1",
+          "field": "price_rub",
+          "offline": 10955.11,
+          "online": 1095511.0
+        }
+      ]
+    },
+    "5.0 eu-1 duplicate delivery counted": {
+      "count": 8,
+      "examples": [
+        {
+          "request_id": "r0099",
+          "app_version": "5.0",
+          "node": "eu-1",
+          "field": "views_24h",
+          "offline": 6,
+          "online": 7
+        },
+        {
+          "request_id": "r0318",
+          "app_version": "5.0",
+          "node": "eu-1",
+          "field": "views_24h",
+          "offline": 5,
+          "online": 7
+        },
+        {
+          "request_id": "r0371",
+          "app_version": "5.0",
+          "node": "eu-1",
+          "field": "views_24h",
+          "offline": 6,
+          "online": 7
+        },
+        {
+          "request_id": "r0422",
+          "app_version": "5.0",
+          "node": "eu-1",
+          "field": "views_24h",
+          "offline": 11,
+          "online": 12
+        },
+        {
+          "request_id": "r0449",
+          "app_version": "5.0",
+          "node": "eu-1",
+          "field": "views_24h",
+          "offline": 9,
+          "online": 10
+        }
+      ]
+    },
+    "5.0 eu-1 unknown category not mapped to OTHER": {
+      "count": 4,
+      "examples": [
+        {
+          "request_id": "r0099",
+          "app_version": "5.0",
+          "node": "eu-1",
+          "field": "category",
+          "offline": "OTHER",
+          "online": "термоноски"
+        },
+        {
+          "request_id": "r0253",
+          "app_version": "5.0",
+          "node": "eu-1",
+          "field": "category",
+          "offline": "OTHER",
+          "online": "термоноски"
+        },
+        {
+          "request_id": "r0371",
+          "app_version": "5.0",
+          "node": "eu-1",
+          "field": "category",
+          "offline": "OTHER",
+          "online": "термоноски"
+        },
+        {
+          "request_id": "r0495",
+          "app_version": "5.0",
+          "node": "eu-1",
+          "field": "category",
+          "offline": "OTHER",
+          "online": "термоноски"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "code_version": "lab3-v1",
+  "data_version": "starter-data",
+  "snapshot_time": "2026-10-01 00:00:00",
+  "model": {
+    "name": "HistGradientBoostingClassifier",
+    "max_iter": 100,
+    "learning_rate": 0.08,
+    "seed": 42
+  },
+  "rows": {
+    "points": 1200,
+    "correct": 1070,
+    "suspicious": 1200,
+    "common": 1070
+  },
+  "roc_auc": {
+    "correct_time_split": 0.6140196265243902,
+    "correct_random_split": 0.6687789351851852,
+    "suspicious_random_common_points": 0.7655381944444444
+  },
+  "audit_differences": 1124,
+  "audit_columns": {
+    "orders_30d": 834,
+    "days_since_last_order": 136,
+    "label": 130,
+    "views_7d": 21,
+    "carts_7d": 3
+  },
+  "explanation": "Random split mixes time periods; suspicious values include future or incorrect point-in-time information."
+}

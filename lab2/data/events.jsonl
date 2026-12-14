@@ -1,0 +1,4 @@
+{"event_id":"view-3","product_id":"item-42","event_time":"2026-01-01T11:58:00Z","event_type":"view","arrival_time":"2026-01-01T11:55:01Z"}
+{"event_id":"view-1","product_id":"item-42","event_time":"2026-01-01T12:00:00Z","event_type":"view","arrival_time":"2026-01-01T11:55:02Z"}
+{"event_id":"view-2","product_id":"item-42","event_time":"2026-01-01T11:59:00Z","event_type":"view","arrival_time":"2026-01-01T11:55:03Z"}
+{"event_id":"view-2","product_id":"item-42","event_time":"2026-01-01T11:59:00Z","event_type":"view","arrival_time":"2026-01-01T11:55:04Z"}

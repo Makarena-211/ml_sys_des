@@ -1,0 +1,181 @@
+{
+  "seed": 2026,
+  "versions": {
+    "python": "3.12.3",
+    "torch": "2.14.1",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.23.2",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "sklearn": "1.7.2"
+  },
+  "quantization_engine": "qnnpack",
+  "warmup": 20,
+  "repeats": 100,
+  "threads": 1,
+  "max_quality_drop": 0.015,
+  "latency_budget_ms": 0.3,
+  "parity_max_abs": 9.5367431640625e-07,
+  "pruned_before_finetune": {
+    "quality": 0.7602327658680117,
+    "slice_quality": {
+      "footwear_size_risk": 0.6688226342003321
+    }
+  },
+  "validation": [
+    {
+      "name": "baseline",
+      "quality": 0.7678501996637244,
+      "slice_quality": {
+        "footwear_size_risk": 0.6821043165467626
+      },
+      "batch_size": 32,
+      "median_ms": 0.017333,
+      "p95_ms": 0.018041,
+      "rows_per_second": 1846189.3497951883,
+      "size_bytes": 152213,
+      "parameters": 37377
+    },
+    {
+      "name": "onnx",
+      "quality": 0.7678501996637244,
+      "slice_quality": {
+        "footwear_size_risk": 0.6821043165467626
+      },
+      "batch_size": 32,
+      "median_ms": 0.022958,
+      "p95_ms": 0.023125,
+      "rows_per_second": 1393849.6384702502,
+      "size_bytes": 150430,
+      "parameters": 37377
+    },
+    {
+      "name": "int8",
+      "quality": 0.7674521857923498,
+      "slice_quality": {
+        "footwear_size_risk": 0.682000553403431
+      },
+      "batch_size": 32,
+      "median_ms": 0.150854,
+      "p95_ms": 0.166825,
+      "rows_per_second": 212125.63140519973,
+      "size_bytes": 43199,
+      "parameters": null
+    },
+    {
+      "name": "pruned",
+      "quality": 0.7662213640184953,
+      "slice_quality": {
+        "footwear_size_risk": 0.6795448256779192
+      },
+      "batch_size": 32,
+      "median_ms": 0.013875,
+      "p95_ms": 0.014667,
+      "rows_per_second": 2306306.3063063063,
+      "size_bytes": 77973,
+      "parameters": 18817
+    }
+  ],
+  "benchmarks": [
+    {
+      "name": "baseline",
+      "batch_size": 1,
+      "median_ms": 0.009333,
+      "p95_ms": 0.00979405,
+      "rows_per_second": 107146.68381013609
+    },
+    {
+      "name": "baseline",
+      "batch_size": 32,
+      "median_ms": 0.017333,
+      "p95_ms": 0.018041,
+      "rows_per_second": 1846189.3497951883
+    },
+    {
+      "name": "baseline",
+      "batch_size": 128,
+      "median_ms": 0.030667,
+      "p95_ms": 0.03166605,
+      "rows_per_second": 4173867.6753513548
+    },
+    {
+      "name": "onnx",
+      "batch_size": 1,
+      "median_ms": 0.00475,
+      "p95_ms": 0.0050021,
+      "rows_per_second": 210526.31578947368
+    },
+    {
+      "name": "onnx",
+      "batch_size": 32,
+      "median_ms": 0.022958,
+      "p95_ms": 0.023125,
+      "rows_per_second": 1393849.6384702502
+    },
+    {
+      "name": "onnx",
+      "batch_size": 128,
+      "median_ms": 0.0825835,
+      "p95_ms": 0.0921958,
+      "rows_per_second": 1549946.417867976
+    },
+    {
+      "name": "int8",
+      "batch_size": 1,
+      "median_ms": 0.123583,
+      "p95_ms": 0.14852705,
+      "rows_per_second": 8091.727826642823
+    },
+    {
+      "name": "int8",
+      "batch_size": 32,
+      "median_ms": 0.150854,
+      "p95_ms": 0.166825,
+      "rows_per_second": 212125.63140519973
+    },
+    {
+      "name": "int8",
+      "batch_size": 128,
+      "median_ms": 0.233583,
+      "p95_ms": 0.25488925,
+      "rows_per_second": 547985.0845309804
+    },
+    {
+      "name": "pruned",
+      "batch_size": 1,
+      "median_ms": 0.008333,
+      "p95_ms": 0.00854405,
+      "rows_per_second": 120004.80019200768
+    },
+    {
+      "name": "pruned",
+      "batch_size": 32,
+      "median_ms": 0.013875,
+      "p95_ms": 0.014667,
+      "rows_per_second": 2306306.3063063063
+    },
+    {
+      "name": "pruned",
+      "batch_size": 128,
+      "median_ms": 0.024062,
+      "p95_ms": 0.024958,
+      "rows_per_second": 5319591.056437536
+    }
+  ],
+  "chosen": "pruned",
+  "test": {
+    "baseline": {
+      "quality": 0.780238697644016,
+      "slice_quality": {
+        "footwear_size_risk": 0.6655597150102645
+      }
+    },
+    "pruned": {
+      "quality": 0.7789271566467377,
+      "slice_quality": {
+        "footwear_size_risk": 0.6519442096365173
+      }
+    }
+  },
+  "elapsed_seconds": 1.7005989580065943
+}

@@ -1,0 +1,71 @@
+{
+  "noise": {
+    "alerts": [],
+    "price_first_candidate": null,
+    "price_first_psi": null,
+    "raw_significant": 0,
+    "adjusted_significant": 0,
+    "max_domain_auc": 0.5221062500000001
+  },
+  "broken": {
+    "alerts": [
+      {
+        "day": 10,
+        "feature": "activity_z",
+        "kind": "data_quality"
+      },
+      {
+        "day": 12,
+        "feature": "score",
+        "kind": "drift"
+      }
+    ],
+    "price_first_candidate": null,
+    "price_first_psi": null,
+    "raw_significant": 11,
+    "adjusted_significant": 11,
+    "max_domain_auc": 0.5340895833333333
+  },
+  "price": {
+    "alerts": [
+      {
+        "day": 10,
+        "feature": "price",
+        "kind": "drift"
+      },
+      {
+        "day": 16,
+        "feature": "score",
+        "kind": "drift"
+      }
+    ],
+    "price_first_candidate": 8,
+    "price_first_psi": 0.12090815219541194,
+    "raw_significant": 25,
+    "adjusted_significant": 23,
+    "max_domain_auc": 0.5294583333333333
+  },
+  "correlation": {
+    "alerts": [
+      {
+        "day": 12,
+        "feature": "domain",
+        "kind": "drift"
+      }
+    ],
+    "price_first_candidate": null,
+    "price_first_psi": null,
+    "raw_significant": 1,
+    "adjusted_significant": 0,
+    "max_domain_auc": 0.94645
+  },
+  "performance": {
+    "n_ready": 8400,
+    "brier": 0.0052095034455527395,
+    "statuses": {
+      "ready": 14,
+      "immature": 5,
+      "incomplete": 1
+    }
+  }
+}

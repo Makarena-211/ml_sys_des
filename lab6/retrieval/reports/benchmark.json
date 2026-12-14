@@ -1,0 +1,79 @@
+{
+  "model": "synthetic retrieval benchmark",
+  "data": {
+    "items": 20000,
+    "queries": 300,
+    "dimension": 64,
+    "invalid_item_vectors": 7,
+    "invalid_query_vectors": 0
+  },
+  "parameters": {
+    "k": 10,
+    "n_lists": 64,
+    "nprobes": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      64
+    ],
+    "seed": 0,
+    "n_iter": 10
+  },
+  "benchmark": {
+    "k": 10,
+    "n_lists": 64,
+    "n_queries": 300,
+    "n_items": 20000,
+    "exact_ms_per_query": 1.385,
+    "fit_ms": 45.365,
+    "rows": [
+      {
+        "nprobe": 1,
+        "recall_at_k": 0.816,
+        "ms_per_query": 0.028
+      },
+      {
+        "nprobe": 2,
+        "recall_at_k": 0.8683,
+        "ms_per_query": 0.055
+      },
+      {
+        "nprobe": 4,
+        "recall_at_k": 0.9137,
+        "ms_per_query": 0.115
+      },
+      {
+        "nprobe": 8,
+        "recall_at_k": 0.9497,
+        "ms_per_query": 0.214
+      },
+      {
+        "nprobe": 16,
+        "recall_at_k": 0.9787,
+        "ms_per_query": 0.482
+      },
+      {
+        "nprobe": 64,
+        "recall_at_k": 1.0,
+        "ms_per_query": 2.386
+      }
+    ]
+  },
+  "dot_without_normalization": {
+    "top10_recall_vs_cosine": 0.269,
+    "mean_item_l2_norm": 25.2103,
+    "median_item_l2_norm": 25.0534,
+    "mean_query_l2_norm": 14.3428
+  },
+  "environment": {
+    "python": "3.14.5",
+    "numpy": "2.5.5",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "processor": "arm",
+    "repetitions": 1,
+    "warmup": 1,
+    "timing": "wall-clock perf_counter; mean over all queries; not p95/p99"
+  }
+}
